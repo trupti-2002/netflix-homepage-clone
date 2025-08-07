@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+  <title>Netflix India-Watch TV shows</title>
+
+  <style>
+    body {
+      background-image: url(netflix.jpg);
+      background-size: cover;
+    }
+
+    .shade {
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(0, 0, 0, 0.8);
+      margin-top: -10px;
+      margin-left: -10px;
+      margin-bottom: -10px;
+    }
+
+    .main {
+      margin-top: 150px;
+      margin-left: 500px;
+    }
+
+    .language
+    {
+      display: flex;
+      color: white;
+      background-color: rgba(0, 0, 0, 0.6);
+      height: 40px;
+      width:140px;
+    }
+
+    .language-select
+    {
+      background-color: rgba(0, 0, 0, 0.6);
+      border: none;
+      color: white;
+    }
+
+    #para1
+    {
+      font-weight: bolder;
+      height: 60px;
+      font-size: 60px;
+      margin-top: -50px;
+      margin-left: -10px;
+    }
+
+    #para2
+    {
+      font-weight: bolder;
+      height: 70px;
+      font-size: 60px;
+      margin-left: 50px;
+    }
+
+    #para3
+    {
+      font-weight: bold;
+      height: 20px;
+      font-size: 20px;
+      margin-left: 110px;
+    }
+
+    #para4
+    {
+      margin-left: 20px;
+      /* font-weight: bold; */
+    }
+
+    .input-design
+    {
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      height: 50px;
+      
+    }
+
+    .button-style
+    {
+      height: 50px;
+      background-color: red;
+      font-size: 20px;
+      font-weight: bold;
+      width: 170px;
+    }
+
+    .nav-button
+    {
+      background-color: red;
+      font-weight: bold;
+    }
+
+    .nav-heading
+    {
+      color: rgb(240, 34, 34);
+      font-weight: bolder;
+      font-size: 50px;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="shade">
+    <div class="row p-5">
+
+      <div class="col-9 text-danger ">
+        <h1 class="ms-5 nav-heading">NETFLIX</h1>
+      </div>
+
+      <div class="col-2 float-end language">
+        <div style="margin-top: 8px;"><span class="bi bi-globe"></span></div>
+        <div>
+          <select name="" id="" class="form-select language-select">
+            <option value="">English</option>
+            <option value="">Hindi</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="col-1 float-start">
+        <button class="btn text-white nav-button">Sign in</button>
+      </div>
+
+    </div>
+
+    <div class="main text-white">
+      <div class="fs-1">
+        <p id="para1" class="w-100">Unlimited movies, TV</p>
+      </div>
+
+      <div class="mt-2">
+        <p id="para2">shows and more</p>
+      </div>
+
+      <div class="mt-2">
+        <p id="para3">Starts at ₹149. Cancel at any time.</p>
+      </div>
+
+      <div>
+        <p id="para4">Ready to watch? Enter your email to create or restart your membership.</p>
+      </div>
+
+      <div class="mt-2 input-group me-6 w-50">
+        <input type="email"  class="form-control input-design" placeholder="Email address">
+        <span><button class="btn btn-danger ms-2 button-style" >Get Started <span>></span>
+          </button></span>
+      </div>
+
+    </div>
+  </div>
+</body>
+
+</html>
